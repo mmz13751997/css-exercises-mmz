@@ -1,1 +1,16 @@
 /* Add CSS Styling */
+
+.container .text {
+    background-color: yellow;
+    color: red;
+    font-size: 20px;
+    text-align: center;
+}
+
+/* class selector has higher priority than type
+as you see below rules don't apply to elements */
+
+div p {
+    background-color: black;
+    color:blue;
+}
